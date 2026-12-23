@@ -17,7 +17,7 @@ public class Contact {
 
     @Override
     public String toString() {
-        return "Ada Lovelace | +1 617 555 0101";
+        return name + " | " + phone;
     }
 }
 
